@@ -1,0 +1,10 @@
+.venv
+__pycache__
+.pytest_cache
+
+my_token.py
+reserve.txt
+api.log
+
+main.py
+*.whl
